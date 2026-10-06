@@ -1,0 +1,8 @@
+#root {
+  min-height: 100vh;
+}
+
+::selection {
+  background: #d8e878;
+  color: #22251f;
+}
