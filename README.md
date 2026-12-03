@@ -1,16 +1,39 @@
-# React + Vite
+# Online Shoppy
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aplicación web de demostración para una tienda de objetos musicales, construida
+con React, Vite y Bootstrap.
 
-Currently, two official plugins are available:
+## Funcionalidades
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Catálogo adaptable a móvil y escritorio, con filtros por categoría y búsqueda.
+- Bolsa de compra con cantidades, subtotal y navegación entre catálogo y compra.
+- Formulario de entrega con validación del navegador y confirmación de pedido.
+- Radio en directo con controles de reproducción y volumen.
+- Formulario de novedades con validación de correo.
 
-## React Compiler
+## Estructura del front-end
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- `src/App.jsx`: estado de la tienda y composición de la página.
+- `src/components/`: encabezado, catálogo, tarjetas de producto, secciones y controles reutilizables.
+- `src/data/products.js`: catálogo y categorías de la tienda.
 
-## Expanding the ESLint configuration
+Repositorio indicado para el proyecto: https://github.com/peru2003/ejemplo-react
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+El flujo de compra es únicamente una demostración de interfaz: no procesa pagos,
+no envía pedidos y no guarda los datos de entrega en un servidor.
+
+## Iniciar el proyecto
+
+Requiere Node.js y npm.
+
+```sh
+npm install
+npm run dev
+```
+
+## Comprobaciones
+
+```sh
+npm run lint
+npm run build
+```
